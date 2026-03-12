@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "pnpm --filter @geezerrrr/agent-town build",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "outputDirectory": "apps/agent-town/.next",
+  "framework": "nextjs",
+  "ignoreCommand": "node -e \"process.exit(0)\""
+}
